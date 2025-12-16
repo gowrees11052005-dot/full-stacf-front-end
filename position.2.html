@@ -1,0 +1,202 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width= initial-scale=1.0">
+    <title>Document</title>
+    <style>
+        body{
+            margin: 0;
+        }
+        .main1{
+            width: 100vw;
+            height: 100vh;
+            background-color: black;
+            position: relative;
+        }
+        .sub11{
+            width: 100vw;
+            height: 70vh;
+            background-color: blueviolet;
+            position: absolute;
+            top: 0vw;
+            left: 0vh;
+
+
+        }
+        .sub11 img{
+             width: 100vw;
+            height: 70vh;
+        }
+        .sub12{
+            width: 100vw;
+            height: 30vh;
+            background-color: brown;
+            position: absolute;
+            top: 30vw;
+            overflow: hidden;
+            transition: all 2s ease-in-out;
+        }
+        .sub12 img{
+            width: 100vw;
+            height: 75vh;
+
+
+        }
+        .main1:hover .sub12{
+            height: 75vh;
+            top: 25vh;
+        }
+        .sub13{
+            
+            position: absolute;
+            top: 3vh;
+            left: 3vw;
+            color: antiquewhite;
+            font-size: x-large;
+        }
+        .sub13 td{
+            padding-left: 50px;
+        }
+        .sub14{
+            width: 100vw;
+            height: 20vh ;
+            position: absolute;
+            bottom: 45vh;
+            left: -10vw;
+            font-size: 200px;
+            text-align: center;
+            color: bisque;
+            left: -10vw;
+        }
+        .main1:hover .sub14{
+            left: 0vw;
+            bottom: 19vh;
+             transition: all 2s ease-in-out;
+             font-weight: bold;
+             z-index: 0;
+        }
+        .sub15 img{
+            width: 100px;
+            height: 10vh;
+            position: absolute;
+            right:2vw ;
+            top: 2vh;
+      }
+      .main2{
+        width: 100vw;
+        height: 100vh;
+        background-color: aqua;
+        position: relative;
+      }
+      .box3{
+        width: 50vw;
+        height: 50vh;
+        overflow: hidden;
+     }
+     .box3 img{
+         width: 50vw;
+        height: 50vh;
+        object-fit: cover;
+        transition: all 1s ease-in-out;
+     }
+     .box3 img:hover{
+        transform: scale3d(1.2,1.2,1.5);
+     }
+      .sub31{
+        background-color: burlywood;
+        position: absolute;
+        left: 0vw;
+        top: 0vh;
+      }
+      .sub32{
+        background-color: blue;
+        position: absolute;
+        top: 0vh;
+        right: 0vw;
+
+     }
+     .sub33{
+        background-color: rebeccapurple;
+        position: absolute;
+        bottom: 0vh;
+        left: ovw;
+     }
+     .sub34{
+        background-color: red;
+        position: absolute;
+        bottom: 0vh;
+        right: 0vw;
+     }
+     .main4{
+        width: 100vw;
+        height: 50vh;
+        background-color: black;
+        color: white;
+        text-align: center;
+     }
+     .main4 button{
+        width: 15vw;
+        height: 5vh;
+        background-color: red;
+        font-size: larger;
+        color: white;
+        border: 2px solid silver;
+        border-radius: 10px;
+     }
+     
+    </style>
+</head>
+<body>
+    <div class="main1">
+        <div class="sub11">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcRW1wBLUPANPs8ThnlC9XITR2Bxcpe3AhSQBw&s" alt="">
+        </div>
+        <div class="sub12">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSO-4w_Xb1xiUhhshOlfdCZP5EB5PxBIK8ezA&s" alt="">
+        </div>
+        <div class="sub13">
+            <table>
+                <tr>
+                    <td>Home</td>
+                    <td>Models</td>
+                    <td>Bookings</td>
+                    <td>Racing</td>
+                    <td>Product</td>
+                </tr>
+            </table>
+        </div>
+        <div class="sub14">
+            F E R R A R  I- F1
+        </div>
+        <div class="sub15">
+            <img src="https://images.seeklogo.com/logo-png/5/1/ferrari-logo-png_seeklogo-53764.png" alt="">
+        </div>
+    </div>
+    <div class="main2">
+        <div class="box3 sub31">
+            <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcSOAq4d5mn3r5K0ARcR1gZ9SQojh1ILJIKd9g&s" alt="">
+        </div>
+   
+     <div class="box3 sub32">
+        <img src="https://encrypted-tbn0.gstatic.com/images?q=tbn:ANd9GcTWrifW3so7AwG0cDxNfHHER8PoVxKvZensfA&s" alt="">
+
+     </div>
+     <div class="box3 sub33">
+        <img src="https://showroom-assets.tradingpaints.gg/pics/632845_4.jpg" alt="">
+
+     </div>
+     <div class="box3 sub34">
+        <img src="https://cdn.ferrari.com/cms/network/media/img/resize/67c83837d12cab001f5ef82d-ferrari-sf-25-social-card-esp?width=1080" alt="">
+     </div>
+    </div>
+     <div class="main4">
+        <br><br><br>
+        <button>Explore</button>
+        <br><br>
+        <p>Lorem ipsum dolor, sit amet consectetur adipisicing elit. Porro, earum impedit accusamus deleniti autem reiciendis debitis beatae. A mollitia cupiditate voluptatibus perferendis rerum? Ullam, officiis! Delectus excepturi dicta vel quod. Lorem, ipsum dolor sit amet consectetur adipisicing elit. Laboriosam, repellendus aut consequatur beatae quidem recusandae dicta inventore dolore ipsam vero et facere cupiditate exercitationem repudiandae ad maiores nostrum dolorum suscipit.</p>
+        <br><br>
+        <h2>ferrari@f1.com</h2>
+     </div>
+</body>
+</html>
